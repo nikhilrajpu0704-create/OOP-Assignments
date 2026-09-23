@@ -1,0 +1,40 @@
+#include <iostream>
+using namespace std;
+
+class Book
+{
+public:
+    string name;
+    string author;
+    int price;
+
+    void input()
+    {
+        cout << "Enter book name: ";
+        cin >> name;
+
+        cout << "Enter author name: ";
+        cin >> author;
+
+        cout << "Enter price: ";
+        cin >> price;
+    }
+
+    void display()
+    {
+        cout << "\nBook Details:" << endl;
+        cout << "Book Name: " << name << endl;
+        cout << "Author: " << author << endl;
+        cout << "Price: " << price << endl;
+    }
+};
+
+int main()
+{
+    Book b;
+
+    b.input();
+    b.display();
+
+    return 0;
+}
