@@ -1,0 +1,50 @@
+#include <iostream>
+using namespace std;
+
+class Book
+{
+public:
+    string name;
+    string author;
+    int price;
+
+    // Default constructor
+    Book()
+    {
+        name = "Unknown";
+        author = "Unknown";
+        price = 0;
+    }
+
+    // Parameterized constructor
+    Book(string n, string a, int p)
+    {
+        name = n;
+        author = a;
+        price = p;
+    }
+
+    void display()
+    {
+        cout << "Book Name: " << name << endl;
+        cout << "Author: " << author << endl;
+        cout << "Price: " << price << endl;
+    }
+};
+
+int main()
+{
+    // Object with default details
+    Book b1;
+
+    // Object with complete information
+    Book b2("C++ Programming", "Bjarne", 500);
+
+    cout << "Book 1:" << endl;
+    b1.display();
+
+    cout << "\nBook 2:" << endl;
+    b2.display();
+
+    return 0;
+}
