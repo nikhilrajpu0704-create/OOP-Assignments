@@ -1,0 +1,33 @@
+#include <iostream>
+using namespace std;
+
+class Student
+{
+public:
+    string name;
+    int rollNo;
+    string branch;
+
+    Student(string name, int rollNo, string branch)
+    {
+        this->name = name;
+        this->rollNo = rollNo;
+        this->branch = branch;
+    }
+
+    void display()
+    {
+        cout << "Name: " << name << endl;
+        cout << "Roll No: " << rollNo << endl;
+        cout << "Branch: " << branch << endl;
+    }
+};
+
+int main()
+{
+    Student s("Rahul", 101, "CSE");
+
+    s.display();
+
+    return 0;
+}
